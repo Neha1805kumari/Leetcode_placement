@@ -10,15 +10,28 @@ public:
         // }
         // return false;
 
-        unordered_set<int> st;
-        for (int x: nums){
-            if(st.find(x)!=st.end()){
-                return true;
-                break;
+
+
+        // unordered_set<int> st;
+        // for (int x: nums){
+        //     if(st.find(x)!=st.end()){
+        //         return true;
+        //         
+        //     }
+        //     st.insert(x);
+        // }
+        // return false;
+
+        
+        unordered_map <int, int > freq;
+         for (int x: nums){
+            if (freq[x] >0){
+                 return true;
+                
             }
-            st.insert(x);
+            freq[x]++;
         }
-        return false;
+         return false ;
         
     }
 };
