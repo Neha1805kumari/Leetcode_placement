@@ -22,7 +22,7 @@ public:
         // }
         // return false;
 
-        
+        // we are using unordered_map  here so if frequency is greater then 0 we will get it 
         unordered_map <int, int > freq;
          for (int x: nums){
             if (freq[x] >0){
