@@ -17,27 +17,27 @@ public:
     //   }  
     // }
 
-    // my approach per better 
-    int i =0;
-    for (int j =0 ;j <nums.size();j++){
-        if (nums[i]==0 && nums[j]!=0){
-            swap(nums[i], nums[j]);
-            i++;                            
-        }else if(nums[i]!=0){
-           i++;
-        }
-    }
+    // // my approach per better 
+    // int i =0;
+    // for (int j =0 ;j <nums.size();j++){
+    //     if (nums[i]==0 && nums[j]!=0){
+    //         swap(nums[i], nums[j]);
+    //         i++;                            
+    //     }else if(nums[i]!=0){
+    //        i++;
+    //     }
+    // }
     
 
 
-    //  // optimal approach 
-    // int i =0;
-    // for (int j=0; j<nums.size(); j++){
-    //     if (nums[j]!=0 ){
-    //         swap(nums[i], nums[j]);
-    //         i++;
-    //     }
-    // }
+     // optimal approach 
+    int i =0;
+    for (int j=0; j<nums.size(); j++){
+        if (nums[j]!=0 ){
+            swap(nums[i], nums[j]);
+            i++;
+        }
+    }
 
     }
 };
