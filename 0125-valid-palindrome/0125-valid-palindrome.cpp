@@ -1,0 +1,17 @@
+class Solution {
+public:
+    bool isPalindrome(string s) {
+        string c;
+        for (int i =0; i< s.size(); i++){
+            if (s[i]>='A' && s[i]<='Z'){
+                s[i]=tolower(s[i]);
+            }
+            if (isalnum(s[i])){
+                c.push_back(s[i]);
+            }
+        }
+        string r = c;
+        reverse(r.begin(), r.end());
+        return c==r;  
+    }
+};
