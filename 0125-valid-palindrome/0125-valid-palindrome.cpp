@@ -10,8 +10,21 @@ public:
                 c.push_back(s[i]);
             }
         }
-        string r = c;
-        reverse(r.begin(), r.end());
-        return c==r;  
+        // string r = c;
+        // reverse(r.begin(), r.end());
+        // return c==r;
+        bool check = true;
+        int i =0;
+        int j = c.size()-1;
+        while (i<j){
+            if (c[i]!=c[j]){
+                check = false;
+                break;
+            }
+            i++;
+            j--;
+        }
+        return check;
+        
     }
 };
