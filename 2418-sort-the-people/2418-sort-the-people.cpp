@@ -6,7 +6,7 @@ public:
         for (int i=0; i<names.size();i++){
             p.push_back({names[i],heights[i]});
         }
-        sort(p.begin(),p.end(),[](pair<string,int>a, pair<string,int>b){return a.second>b.second;});
+        sort(p.begin(),p.end(),[](pair<string,int>&a, pair<string,int>&b){return a.second>b.second;});
         for(int i=0; i <names.size();i++){
             r.push_back(p[i].first);
         }
